@@ -2,11 +2,16 @@
 
 Proyecto de automatización de pruebas E2E web sobre la tienda **Demoblaze** (https://www.demoblaze.com/), cubriendo los flujos de registro de usuario, inicio de sesión y compra completa de productos. Desarrollado con Java 17, Maven, Serenity BDD bajo el patrón Screenplay, Cucumber y Selenium WebDriver.
 
+Adjunto mi proyecto hecho con python pytest seleniumwebdriver y allure
+```
+https://github.com/SalasJean/nttdata_qa-automation-demoblaze-selenium-bdd.git
+```
+
 ## Requisitos
 - **Java JDK:** 17 o superior.
 - **Apache Maven:** 3.9.9 (o compatible con Java 17).
 - **Google Chrome:** instalado en el equipo (ChromeDriver se gestiona con `autodownload = true` desde `serenity.conf`).
-- Conexión a internet para acceder a Demoblaze.
+- Conexión a internet para acceder a Demoblaze para ser especificos para acceder al alert de JavaScript.
 
 ## Estructura del Proyecto
 
